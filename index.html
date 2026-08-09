@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="google-site-verification" content="Ww8HVst8e0gG37m2mdc57bZf1F6a-yMbBL6QV_HM1RU" />
+
     <title>Vincent's App</title>
 
     <link rel="stylesheet" href="style.css">
@@ -12,147 +14,146 @@
 
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <div class="logo">Vincent's App</div>
+<!-- Navigation -->
+<nav>
+    <div class="logo">Vincent's App</div>
 
-        <div class="nav-buttons">
-            <button onclick="showSection('home', this)">Home</button>
-            <button onclick="showSection('about', this)">About</button>
-            <button onclick="showSection('hobbies', this)">Hobbies</button>
-            <button onclick="showSection('contact', this)">Contact</button>
-        </div>
-    </nav>
-
-
-    <!-- Home -->
-    <section id="home" class="section active">
-
-        <div class="hero">
-
-            <div class="hero-text">
-
-                <p class="welcome">WELCOME TO MY WEBSITE</p>
-
-                <h1>Hello, I'm <span>Vincent</span> 👋</h1>
-
-                <p>
-                    Welcome to my first website and app project.
-                    I am learning how to build websites and apps
-                    using HTML, CSS and JavaScript.
-                </p>
-
-                <button class="main-button" onclick="sayHello()">
-                    Click Me 🚀
-                </button>
-
-                <p id="message"></p>
-
-            </div>
-
-            <div class="hero-image">
-                <img src="images/eren.png" alt="Eren">
-            </div>
-
-        </div>
-
-    </section>
+    <div class="nav-buttons">
+        <button onclick="showSection('home', this)">Home</button>
+        <button onclick="showSection('about', this)">About</button>
+        <button onclick="showSection('hobbies', this)">Hobbies</button>
+        <button onclick="showSection('contact', this)">Contact</button>
+    </div>
+</nav>
 
 
-    <!-- About -->
-    <section id="about" class="section">
+<!-- Home -->
+<section id="home" class="section active">
 
-        <div class="card">
+    <div class="hero">
 
-            <h2>About Me 👤</h2>
+        <div class="hero-text">
+
+            <p class="welcome">WELCOME TO MY WEBSITE</p>
+
+            <h1>Hello, I'm <span>Vincent</span> 👋</h1>
 
             <p>
-                Hi! My name is Vincent.
-                I am learning how to build websites and apps.
+                Welcome to my first website and app project.
+                I am learning how to build websites and apps
+                using HTML, CSS and JavaScript.
             </p>
 
-            <p>
-                This project is one of my first steps into
-                programming and web development.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- Hobbies -->
-    <section id="hobbies" class="section">
-
-        <div class="card">
-
-            <h2>My Hobbies 🎮</h2>
-
-            <ul>
-                <li>⚽ Football</li>
-                <li>🎮 Gaming</li>
-                <li>💻 Coding</li>
-            </ul>
-
-            <h2>My Goals 🚀</h2>
-
-            <ol>
-                <li>Learn HTML</li>
-                <li>Learn CSS</li>
-                <li>Learn JavaScript</li>
-                <li>Become a Web Developer</li>
-            </ol>
-
-        </div>
-
-    </section>
-
-
-    <!-- Contact -->
-    <section id="contact" class="section">
-
-        <div id="contactForm" class="card">
-
-            <h2>Contact Me 📩</h2>
-
-            <p>Send me a message using the form below.</p>
-
-            <input
-                type="text"
-                id="name"
-                placeholder="Your Name"
-            >
-
-            <input
-                type="email"
-                id="email"
-                placeholder="Your Email"
-            >
-
-            <textarea
-                id="userMessage"
-                placeholder="Your Message"
-            ></textarea>
-
-            <button class="main-button" onclick="sendMessage()">
-                Send Message 🚀
+            <button class="main-button" onclick="sayHello()">
+                Click Me 🚀
             </button>
 
-            <p id="contactMessage"></p>
+            <p id="message"></p>
 
         </div>
 
-    </section>
+        <div class="hero-image">
+            <img src="images/eren.png" alt="Eren">
+        </div>
+
+    </div>
+
+</section>
 
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Vincent's App | Built with HTML, CSS & JavaScript</p>
-    </footer>
+<!-- About -->
+<section id="about" class="section">
+
+    <div class="card">
+
+        <h2>About Me 👤</h2>
+
+        <p>
+            Hi! My name is Vincent.
+            I am learning how to build websites and apps.
+        </p>
+
+        <p>
+            This project is one of my first steps into
+            programming and web development.
+        </p>
+
+    </div>
+
+</section>
 
 
-    <script src="script.js"></script>
+<!-- Hobbies -->
+<section id="hobbies" class="section">
+
+    <div class="card">
+
+        <h2>My Hobbies 🎮</h2>
+
+        <ul>
+            <li>⚽ Football</li>
+            <li>🎮 Gaming</li>
+            <li>💻 Coding</li>
+        </ul>
+
+        <h2>My Goals 🚀</h2>
+
+        <ol>
+            <li>Learn HTML</li>
+            <li>Learn CSS</li>
+            <li>Learn JavaScript</li>
+            <li>Become a Web Developer</li>
+        </ol>
+
+    </div>
+
+</section>
+
+
+<!-- Contact -->
+<section id="contact" class="section">
+
+    <div id="contactForm" class="card">
+
+        <h2>Contact Me 📩</h2>
+
+        <p>Send me a message using the form below.</p>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Your Email"
+        >
+
+        <textarea
+            id="userMessage"
+            placeholder="Your Message"
+        ></textarea>
+
+        <button class="main-button" onclick="sendMessage()">
+            Send Message 🚀
+        </button>
+
+        <p id="contactMessage"></p>
+
+    </div>
+
+</section>
+
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Vincent's App | Built with HTML, CSS & JavaScript</p>
+</footer>
+
+
+<script src="script.js"></script>
 
 </body>
-
 </html>
